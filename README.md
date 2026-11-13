@@ -51,7 +51,11 @@ is kept in different repositories.
 - What special prizes were seen to come to at a broker is here
 
 The two are tied by a parlor's `id` and nothing else. Removing either does
-nothing to the other. app.p-lens.jp does not read this repository.
+nothing to the other. app.p-lens.jp reads the lines of a sum at
+4-yen pachinko and 20-yen pachislot corners: as a parlor is chosen, it works
+the exchange out of that parlor's latest line, none dated after the day, and
+fills it into a play's terms, passing over a line that does not fit the
+corner's rate.
 
 ## Format
 
