@@ -46,7 +46,7 @@ is kept in different repositories.
 
 - The list of parlors, and each parlor's corners and rates (what it rents at,
   replays at, and the balls or medals each kind of its special prizes takes),
-  are in [p-lens-parlors](https://github.com/p-lens/p-lens-parlors): what a
+  are in [p-lens-parlors](https://github.com/p-lens-dev/p-lens-parlors): what a
   parlor posts. No yen appears there
 - What special prizes were seen to come to at a broker is here
 
