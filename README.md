@@ -84,7 +84,7 @@ broker that buys the parlor's special prizes. It has no `game`, `tier`,
 | `tokens` | in a line of a sum, always unless `prize` | The balls or medals the parlor took for the special prizes |
 | `yen` | always in a line of a sum | What the broker paid for them, in yen |
 | `submission` | always | The id of the report at survey.p-lens.jp the observation was told in. Where the same report said something of the parlor too, an issue in p-lens-parlors has the same id |
-| `observer` | always | The observer: a pseudonym their device made for itself (a UUID), never a person's name. One observer's observations stand under one pseudonym |
+| `observer` | always | The observer: a pseudonym their device made for itself (a UUID), never a person's name. One observer's observations stand under one pseudonym, save those of a report with a nickname: its pseudonym is a UUIDv7 made for that report alone, of the moment it was sent and the nickname's hash, and is another for each report (under the same nickname, all after the moment is the same; anyone may write the same nickname, so it is not always the same person) |
 
 The least that can be exchanged — from ¥500, from ¥1,000 — is read from the
 smallest `yen` among the observations. When a number changes, what is seen
@@ -157,7 +157,8 @@ replays at, what each prize takes — becomes an issue in p-lens-parlors, and no
 yen is filed there.
 
 Lines already there are not rewritten. A made-up line is removed by a commit to
-`main` that deletes it; every line of one `observer` can be removed together.
+`main` that deletes it; every line of one `observer` can be removed together
+(a report with a nickname has an `observer` of its own).
 
 survey.p-lens.jp sets down only lines that pass `bun run check`. A line that
 fails it stops the publishing, so when the format changes, survey.p-lens.jp
